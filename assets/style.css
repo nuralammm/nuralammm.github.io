@@ -50,7 +50,7 @@ a { color: inherit; }
 .orbit-two { width: min(390px,90vw); height: 270px; transform: rotate(42deg); border-color: #D8FF4F; }
 .core { width: 144px; height: 144px; border-radius: 38px; display: flex; flex-direction: column; align-items: center; justify-content: center; background: linear-gradient(145deg,#D8FF4F 0%,#C7E98A 42%,#B9A4FF 100%); box-shadow: 0 22px 55px #B9A4FF30; color: #242424; transform: rotate(-7deg); z-index: 2; }
 .core strong { font-size: 52px; line-height: 1; font-weight: 800; letter-spacing: -4px; }
-.core small { margin-top: 8px; color: var(--cream); font: 9px Inter,Arial,sans-serif; letter-spacing: 1px; }
+.core small { margin-top: 8px; color: var(--ink); font: 9px Inter,Arial,sans-serif; letter-spacing: 1px; }
 .node { position: absolute; z-index: 3; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; box-shadow: 0 8px 24px #24242410; color: #705F80; font: 10px Inter,Arial,sans-serif; }
 .node-a { top: 48px; left: 8%; } .node-b { top: 47%; right: 0; } .node-c { bottom: 38px; left: 16%; }
 .spark { position: absolute; color: var(--saffron); font-size: 25px; }
