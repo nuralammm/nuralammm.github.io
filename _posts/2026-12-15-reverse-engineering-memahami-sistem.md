@@ -6,6 +6,8 @@ categories:
   - research-learning
 description: "Mengenal reverse engineering sebagai pendekatan untuk memahami struktur, logika, dan mekanisme kerja sebuah sistem melalui analisis terhadap perilakunya."
 reading_time: 8
+image: /assets/images/covers/reverse-engineering.svg
+image_alt: "Ilustrasi reverse engineering: analisis sistem menjadi dokumentasi dan pemahaman arsitektur"
 ---
 
 # Reverse Engineering: Memahami Sistem dari Cara Kerjanya
@@ -29,7 +31,7 @@ Secara sederhana:
 - **Forward engineering:** Requirement → Design → Implementation → Product.
 - **Reverse engineering:** Existing Product → Analysis → Design Recovery → Specification.
 
-Tujuannya bukan sekadar menyalin produk yang sudah ada, melainkan memperoleh pemahaman teknis yang dapat digunakan untuk dokumentasi, pemeliharaan, interoperabilitas, audit keamanan yang sah, atau pengembangan sistem baru.
+Tujuannya bukan sekadar menyalin produk yang sudah ada, melainkan memperoleh pemahaman teknis yang dapat digunakan untuk dokumentasi, pemeliharaan, interoperabilitas, audit keamanan yang sah, atau pengembangan sistem baru.\n\n![Perbandingan forward engineering dan reverse engineering](/assets/images/articles/forward-vs-reverse.svg)\n\n<small class="media-caption">Gambar 1. Forward engineering bergerak dari kebutuhan menuju produk, sedangkan reverse engineering menelusuri produk untuk memulihkan pemahaman desain.</small>
 
 ## Mengapa Reverse Engineering Penting?
 
@@ -64,7 +66,7 @@ Proses reverse engineering dapat dibagi menjadi beberapa tahapan.
 3. **Static analysis** — menganalisis struktur source code atau binary yang memang boleh diperiksa.
 4. **Dynamic analysis** — mengamati perilaku sistem ketika dijalankan dalam lingkungan pengujian.
 5. **Architecture reconstruction** — menyusun kembali gambaran modul, dependensi, dan aliran data.
-6. **Documentation** — mendokumentasikan hasil analisis dan asumsi yang belum terverifikasi.
+6. **Documentation** — mendokumentasikan hasil analisis dan asumsi yang belum terverifikasi.\n\n![Animasi alur reverse engineering dari observasi hingga dokumentasi](/assets/images/diagrams/reverse-engineering-workflow.svg)\n\n<small class="media-caption">Gambar 2. Alur analisis berulang: observasi, analisis, rekonstruksi, dan dokumentasi. Titik bergerak menunjukkan aliran proses.</small>
 
 ## Contoh Praktis: Memahami API dari Perilakunya
 
