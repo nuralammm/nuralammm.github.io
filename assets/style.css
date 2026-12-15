@@ -1,22 +1,28 @@
- :root {
-   /* Primary palette */
-   --blue: #212640;
-   --green: #26A9BC;
-   /* Supporting palette */
-   --purple: #635EB7;
-   --slate-purple: #66648E;
-   --slate-blue: #4E6288;
-   /* Neutral palette */
-   --ink: #212640;
-   --muted: #66648E;
-   --line: #D0D5D9;
-   --paper: #FFFFFF;
-   --soft: #F5F6F8;
-   /* Additional colors */
-   --teal-soft: #E8F6F8;
-   --purple-soft: #F0EFF9;
-   --navy-soft: #ECEEF3;
- }
+:root {
+  /* Endless Sunset Palette */
+  --blue: #540B9D;
+  --green: #F9972F;
+
+  --purple: #E84545;
+  --slate-purple: #704A91;
+  --slate-blue: #795C91;
+
+  /* Neutral palette */
+  --ink: #35105A;
+  --muted: #795C91;
+  --line: #E9DFEE;
+  --paper: #FFFFFF;
+  --soft: #FFFAF0;
+
+  /* Supporting colors */
+  --teal-soft: #F9EEB9;
+  --purple-soft: #F4EAF9;
+  --navy-soft: #F9EEB9;
+
+  --yellow: #EED744;
+  --yellow-soft: #F9EEB9;
+  --red: #E84545;
+}
 
  * {
    box-sizing: border-box
@@ -888,221 +894,308 @@
    }
  }
 
- /* =========================================
-   NEW COLOR IDENTITY
-   Navy + Teal + Purple
+ 
+/* =========================================
+   ENDLESS SUNSET COLOR IDENTITY
+   Deep Grape + Saffron + Yellow + Milani
 ========================================= */
- /* Top accent */
- .topline {
-   background: linear-gradient(90deg,
-       var(--blue),
-       var(--purple),
-       var(--green));
- }
 
- /* Navigation */
- .nav a:hover,
- .nav a.active,
- .footer a:hover {
-   color: var(--green);
- }
+/* Top accent */
+.topline {
+  background: linear-gradient(
+    90deg,
+    #540B9D,
+    #E84545,
+    #F9972F,
+    #EED744
+  );
+}
 
- .nav .nav-github {
-   color: var(--blue);
-   border-color: var(--line);
- }
+/* Navigation */
+.nav a:hover,
+.nav a.active,
+.footer a:hover {
+  color: var(--green);
+}
 
- /* Brand */
- .brand-mark {
-   background: var(--blue);
- }
+.nav .nav-github {
+  color: var(--blue);
+  border-color: var(--line);
+}
 
- .brand-dot,
- .blue-dot {
-   color: var(--green);
- }
+/* Brand */
+.brand-mark {
+  background: linear-gradient(145deg, #540B9D, #704A91);
+}
 
- /* Hero */
- .eyebrow {
-   color: var(--slate-purple);
- }
+.brand-dot,
+.blue-dot {
+  color: var(--green);
+}
 
- .status-dot {
-   background: var(--green);
-   box-shadow: 0 0 0 4px var(--teal-soft);
- }
+/* Hero */
+.eyebrow {
+  color: var(--slate-purple);
+}
 
- .gradient-text {
-   background: linear-gradient(95deg,
-       var(--blue),
-       var(--purple) 55%,
-       var(--green));
-   -webkit-background-clip: text;
-   background-clip: text;
-   color: transparent;
- }
+.status-dot {
+  background: var(--green);
+  box-shadow: 0 0 0 4px #FDF1DF;
+}
 
- .button-primary {
-   background: var(--blue);
- }
+.gradient-text {
+  background: linear-gradient(
+    95deg,
+    #540B9D,
+    #E84545 55%,
+    #F9972F
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
 
- .button-primary:hover {
-   box-shadow: 0 10px 24px #21264025;
- }
+.hero-lead {
+  color: #74677F;
+}
 
- .text-link,
- .read-link,
- .list-arrow {
-   color: var(--purple);
- }
+/* Buttons */
+.button-primary {
+  background: linear-gradient(135deg, #540B9D, #704A91);
+  color: white;
+}
 
- /* Hero illustration */
- .orbit {
-   border-color: var(--line);
- }
+.button:hover {
+  box-shadow: 0 10px 24px #540B9D20;
+}
 
- .orbit-two {
-   border-color: #DCD9ED;
- }
+.text-link,
+.read-link,
+.list-arrow {
+  color: var(--blue);
+}
 
- .core {
-   background: linear-gradient(145deg,
-       var(--blue),
-       var(--purple));
-   box-shadow: 0 22px 55px #21264030;
- }
+.text-link:hover,
+.read-link:hover {
+  color: var(--green);
+}
 
- .core small {
-   color: #D9D8F2;
- }
+/* Hero illustration */
+.orbit {
+  border-color: #E9DFEE;
+}
 
- .spark {
-   color: var(--green);
- }
+.orbit-two {
+  border-color: #F1DFCA;
+}
 
- .spark-b {
-   color: var(--purple);
- }
+.core {
+  background: linear-gradient(
+    145deg,
+    #540B9D,
+    #704A91 70%,
+    #E84545
+  );
+  box-shadow: 0 22px 55px #540B9D30;
+}
 
- /* Intro */
- .intro-band,
- .topics-section {
-   background: var(--soft);
-   border-color: var(--line);
- }
+.core small {
+  color: #F9EEB9;
+}
 
- .intro-inner strong {
-   color: var(--blue);
- }
+.node {
+  border-color: var(--line);
+  color: #705F80;
+}
 
- /* Featured content */
- .visual-blue {
-   background: linear-gradient(135deg,
-       #ECEEF5,
-       #DCDDEA);
- }
+.spark {
+  color: var(--green);
+}
 
- .visual-green {
-   background: linear-gradient(135deg,
-       #E8F6F8,
-       #D4EEF1);
- }
+.spark-b {
+  color: var(--red);
+}
 
- .visual-label {
-   color: var(--slate-blue);
- }
+/* Intro */
+.intro-band,
+.topics-section {
+  background: var(--soft);
+  border-color: var(--line);
+}
 
- .code-window {
-   border-color: var(--line);
-   color: var(--blue);
- }
+.intro-inner p {
+  color: #74677F;
+}
 
- .code-window i {
-   color: var(--purple);
- }
+.intro-inner strong {
+  color: var(--blue);
+}
 
- .code-window b {
-   color: var(--green);
- }
+/* Section metadata */
+.intro-index,
+.section-note,
+.hero-meta {
+  color: #988BA2;
+}
 
- .stack-visual {
-   color: var(--slate-purple);
- }
+/* Featured cards */
+.feature-card {
+  border-color: var(--line);
+}
 
- .stack-visual span {
-   border-color: #C8E7EA;
- }
+.feature-card:hover {
+  box-shadow: 0 18px 42px #540B9D12;
+}
 
- .stack-visual b {
-   color: var(--green);
- }
+.visual-blue {
+  background: linear-gradient(
+    135deg,
+    #F4EAF9,
+    #E9DDF3
+  );
+}
 
- /* Cards */
- .feature-card:hover {
-   box-shadow: 0 18px 42px #21264012;
- }
+.visual-green {
+  background: linear-gradient(
+    135deg,
+    #FFF7DC,
+    #F9EEB9
+  );
+}
 
- .post-meta {
-   color: var(--slate-purple);
- }
+.visual-label {
+  color: var(--slate-purple);
+}
 
- /* Writing list */
- .writing-list {
-   border-color: var(--line);
- }
+.code-window {
+  border-color: #E4D5EE;
+  color: #35105A;
+}
 
- .list-item {
-   border-color: var(--line);
- }
+.code-window i {
+  color: var(--blue);
+}
 
- .list-item:hover .list-title strong {
-   color: var(--purple);
- }
+.code-window b {
+  color: var(--green);
+}
 
- /* Topics */
- .topic-card {
-   border-color: var(--line);
- }
+.code-muted {
+  color: #A394AC;
+}
 
- .topic-card:hover {
-   border-color: var(--green);
- }
+.window-dots {
+  color: #B7A7C0;
+}
 
- .topic-icon {
-   background: var(--purple-soft);
-   color: var(--purple);
- }
+/* Stack visual */
+.stack-visual {
+  color: #795C91;
+}
 
- .topic-bottom {
-   color: var(--green);
- }
+.stack-visual span {
+  border-color: #F0D9B8;
+  background: #FFFFFFD9;
+}
 
- /* About */
- .about-mark {
-   color: var(--navy-soft);
- }
+.stack-visual b {
+  color: var(--green);
+}
 
- .about-mark span {
-   color: var(--green);
- }
+/* Post content */
+.post-meta {
+  color: var(--slate-purple);
+}
 
- /* Closing section */
- .closing-band {
-   background: linear-gradient(110deg,
-       #212640,
-       #35375E 60%,
-       #266F80);
- }
+.card-content p,
+.about-copy p {
+  color: #74677F;
+}
 
- .closing-band .eyebrow {
-   color: #8EDAE3;
- }
+/* Writing list */
+.writing-list,
+.list-item {
+  border-color: var(--line);
+}
 
- .button-light {
-   color: var(--blue);
- }
+.list-no,
+.topic-count {
+  color: #A394AC;
+}
 
- /* Footer */
- .footer {
-   border-color: var(--line);
- }
+.list-title small {
+  color: #897A96;
+}
+
+.list-item:hover .list-title strong {
+  color: var(--green);
+}
+
+/* Topics */
+.topic-card {
+  border-color: var(--line);
+  background: white;
+}
+
+.topic-card:hover {
+  border-color: var(--green);
+}
+
+.topic-icon {
+  background: #F4EAF9;
+  color: var(--blue);
+}
+
+.topic-bottom {
+  color: var(--green);
+}
+
+/* About */
+.about-mark {
+  color: #F4EAF9;
+}
+
+.about-mark span {
+  color: var(--green);
+}
+
+/* Closing section */
+.closing-band {
+  background: linear-gradient(
+    110deg,
+    #35105A,
+    #540B9D 55%,
+    #8B3990
+  );
+  color: white;
+}
+
+.closing-band .eyebrow {
+  color: #F9EEB9;
+}
+
+.button-light {
+  background: #F9EEB9;
+  color: #540B9D;
+}
+
+.button-light:hover {
+  background: #EED744;
+}
+
+/* Footer */
+.footer {
+  border-color: var(--line);
+}
+
+.footer > span {
+  color: #988BA2;
+}
+
+/* Responsive navigation */
+@media (max-width: 760px) {
+  .nav {
+    background: white;
+    border-color: var(--line);
+  }
+}
