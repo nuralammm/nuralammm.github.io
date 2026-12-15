@@ -1,0 +1,28 @@
+---
+layout: default
+title: "Categories"
+description: "Jelajahi artikel berdasarkan kategori topik."
+permalink: /categories/
+---
+<section class="listing-hero">
+  <div class="wrap">
+    <span class="eyebrow">BROWSE BY TOPIC</span>
+    <h1>Explore <span class="gradient-text">Categories.</span></h1>
+    <p>Temukan tulisan berdasarkan area eksplorasi dan topik yang dibahas.</p>
+  </div>
+</section>
+<section class="section listing-section">
+  <div class="wrap">
+    <div class="category-directory">
+      {% assign category_slugs = "artificial-intelligence,agentic-ai,software-development,research-learning,projects-experiments,personal-notes,vibe-coding" | split: "," %}
+      {% for slug in category_slugs %}
+        {% assign matching_posts = site.posts | where_exp: "post", "post.categories contains slug" %}
+        <a class="category-directory-item" href="{{ '/categories/' | append: slug | append: '/' | relative_url }}">
+          <span class="category-directory-count">{{ matching_posts | size | prepend: '0' | slice: -2, 2 }}</span>
+          <span><strong>{{ slug | replace: '-', ' ' | capitalize }}</strong><small>{{ matching_posts | size }} artikel</small></span>
+          <span class="list-arrow">↗</span>
+        </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
