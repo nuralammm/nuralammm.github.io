@@ -210,8 +210,8 @@ a { color: inherit; }
   --lavender: #F1EDFF;
 }
 body { background: #FFFFFF; color: #242424; }
-.topline { background: linear-gradient(90deg,#D8FF4F 0%,#B9A4FF 58%,#FF305A 100%); }
-.brand-mark { background: linear-gradient(145deg,#B9A4FF,#8D70D9); color:#242424; }
+.topline { background: linear-gradient(90deg,#B9A4FF 0%,#8D70D9 100%); }
+.brand-mark { background: #D8FF4F; color:#242424; }
 .brand-dot, .status-dot, .spark { color:#D8FF4F; }
 .status-dot { background:#D8FF4F; box-shadow:0 0 0 4px #EFF8D0; }
 .nav a:hover, .nav a.active, .footer a:hover { color:#8D70D9; }
