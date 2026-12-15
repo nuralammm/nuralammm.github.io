@@ -230,11 +230,13 @@ body { background: #FFFFFF; color: #242424; }
 .topic-icon { background:#F1EDFF; color:#765CCB; }
 .topic-bottom, .article-back, .article-body a, .article-footer a, .read-link { color:#765CCB; }
 .list-arrow { color:#765CCB; }
-.closing-band { background:linear-gradient(110deg,#242424 0%,#51417F 58%,#8D70D9 100%); }
-.closing-band .eyebrow { color:#D8FF4F; }
+.closing-band { background:linear-gradient(110deg,#D8FF4F 0%,#C7E98A 42%,#B9A4FF 100%); color:#242424; }
+.closing-band .eyebrow { color:#51417F; }
+.closing-band .closing-inner h2 { color:#242424; }
+.closing-band .closing-inner p { color:#41464D; }
 .button-light { color:#242424; background:#D8FF4F; }
 .button-light:hover { background:#B9A4FF; }
-.button-outline-light { color:#FFFFFF; border-color:#FFFFFF80; }
+.button-outline-light { color:#242424; border-color:#24242480; }
 .article-body blockquote { border-left-color:#D8FF4F; }
 .article-body code, .article-tags a { background:#F1EDFF; color:#765CCB; }
 .article-list-main h3 a:hover { color:#765CCB; }
