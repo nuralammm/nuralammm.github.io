@@ -1,0 +1,33 @@
+---
+layout: default
+title: "All Articles"
+description: "Arsip seluruh artikel, catatan, dan dokumentasi eksplorasi teknologi."
+permalink: /blog/
+---
+<section class="listing-hero">
+  <div class="wrap">
+    <span class="eyebrow">KNOWLEDGE &amp; NOTES</span>
+    <h1>All <span class="gradient-text">Articles.</span></h1>
+    <p>Arsip tulisan tentang AI, Agentic AI, software development, riset, dan eksperimen teknologi.</p>
+  </div>
+</section>
+<section class="section listing-section">
+  <div class="wrap">
+    <div class="listing-toolbar"><h2>Published articles</h2><span>{{ site.posts | size }} artikel</span></div>
+    <div class="article-list">
+      {% for post in site.posts %}
+      <article class="article-list-item">
+        <div class="article-list-date">{{ post.date | date: "%d %b %Y" }}</div>
+        <div class="article-list-main">
+          <div class="article-tags">{% for category in post.categories %}<a href="{{ '/categories/' | append: category | append: '/' | relative_url }}">{{ category | replace: '-', ' ' }}</a>{% endfor %}</div>
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p>
+          <a class="read-link" href="{{ post.url | relative_url }}">Baca artikel <span>→</span></a>
+        </div>
+      </article>
+      {% else %}
+      <p>Belum ada artikel yang diterbitkan.</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
