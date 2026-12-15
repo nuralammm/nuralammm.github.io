@@ -1,0 +1,31 @@
+---
+layout: default
+---
+<section class="listing-hero">
+  <div class="wrap">
+    <a class="article-back" href="{{ '/categories/' | relative_url }}">← Semua kategori</a>
+    <span class="eyebrow">CATEGORY ARCHIVE</span>
+    <h1>{{ page.category | replace: '-', ' ' | capitalize }}<span class="gradient-text">.</span></h1>
+    <p>{{ page.description | default: "Artikel dan catatan dalam kategori ini." }}</p>
+  </div>
+</section>
+<section class="section listing-section">
+  <div class="wrap">
+    {% assign category_posts = site.posts | where_exp: "post", "post.categories contains page.category" %}
+    <div class="listing-toolbar"><h2>Articles in this category</h2><span>{{ category_posts | size }} artikel</span></div>
+    <div class="article-list">
+      {% for post in category_posts %}
+      <article class="article-list-item">
+        <div class="article-list-date">{{ post.date | date: "%d %b %Y" }}</div>
+        <div class="article-list-main">
+          <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3>
+          <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p>
+          <a class="read-link" href="{{ post.url | relative_url }}">Baca artikel <span>→</span></a>
+        </div>
+      </article>
+      {% else %}
+      <p>Belum ada artikel dalam kategori ini.</p>
+      {% endfor %}
+    </div>
+  </div>
+</section>
