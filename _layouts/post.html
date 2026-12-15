@@ -1,0 +1,22 @@
+---
+layout: default
+---
+<section class="article-page">
+  <div class="wrap article-wrap">
+    <a class="article-back" href="{{ '/blog/' | relative_url }}">← Semua artikel</a>
+    <header class="article-head">
+      <div class="eyebrow">{{ page.categories | first | replace: '-', ' ' | capitalize }}</div>
+      <h1>{{ page.title }}</h1>
+      <div class="article-meta">
+        <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time>
+        {% if page.reading_time %}<span> · {{ page.reading_time }} MIN READ</span>{% endif %}
+      </div>
+      {% if page.description %}<p class="article-lead">{{ page.description }}</p>{% endif %}
+    </header>
+    <article class="article-body">{{ content }}</article>
+    <div class="article-footer">
+      <a href="{{ '/blog/' | relative_url }}">← Kembali ke artikel</a>
+      <a href="https://github.com/nuralammm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </div>
+  </div>
+</section>
