@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -29,6 +32,8 @@
       <a href="#software-development">Development</a>
       <a href="#research">Research</a>
       <a href="#projects">Projects</a>
+      <a href="/blog/">Articles</a>
+      <a href="/categories/">Categories</a>
       <a href="/about/">About</a>
       <a class="nav-github" href="https://github.com/nuralammm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
@@ -74,31 +79,31 @@
             <div class="topic-icon">✳</div><span class="topic-count">01</span>
             <h3>Artificial Intelligence</h3>
             <p>Generative AI, Large Language Models, AI tools, AI engineering, dan otomatisasi berbasis AI.</p>
-            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
+            <a class="topic-bottom" href="/categories/artificial-intelligence/">Explore topic <span>→</span></a>
           </article>
           <article class="topic-card" id="agentic-ai">
             <div class="topic-icon">◇</div><span class="topic-count">02</span>
             <h3>Agentic AI</h3>
             <p>AI Agents, Multi-Agent Systems, Agentic Workflow, dan pengembangan sistem otonom.</p>
-            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
+            <a class="topic-bottom" href="/categories/agentic-ai/">Explore topic <span>→</span></a>
           </article>
           <article class="topic-card" id="software-development">
             <div class="topic-icon">⌘</div><span class="topic-count">03</span>
             <h3>Software Development</h3>
             <p>Vibe Coding, programming, framework, software architecture, database, API, DevOps, dan cloud.</p>
-            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
+            <a class="topic-bottom" href="/categories/software-development/">Explore topic <span>→</span></a>
           </article>
           <article class="topic-card" id="research">
             <div class="topic-icon">⌕</div><span class="topic-count">04</span>
             <h3>Research &amp; Learning</h3>
             <p>Riset ilmiah, paper review, data science, analisis data, tutorial, dan pembelajaran.</p>
-            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
+            <a class="topic-bottom" href="/categories/research-learning/">Explore topic <span>→</span></a>
           </article>
           <article class="topic-card" id="projects">
             <div class="topic-icon">▧</div><span class="topic-count">05</span>
             <h3>Projects &amp; Experiments</h3>
             <p>Dokumentasi proyek AI, pengembangan aplikasi, eksperimen teknis, dan kontribusi open-source.</p>
-            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
+            <a class="topic-bottom" href="/categories/projects-experiments/">Explore topic <span>→</span></a>
           </article>
         </div>
       </div>
@@ -111,10 +116,20 @@
           <p class="section-note">Catatan dan publikasi terbaru seputar teknologi.</p>
         </div>
         <div class="writing-list">
-          <div class="list-item"><span class="list-no">01</span><div class="list-title"><strong>Artikel pertama segera hadir</strong><small>Artificial Intelligence · Coming Soon</small></div><span class="list-arrow">↗</span></div>
-          <div class="list-item"><span class="list-no">02</span><div class="list-title"><strong>Eksplorasi Agentic AI</strong><small>Agentic AI · Coming Soon</small></div><span class="list-arrow">↗</span></div>
-          <div class="list-item"><span class="list-no">03</span><div class="list-title"><strong>Software Development with AI</strong><small>Software Development · Coming Soon</small></div><span class="list-arrow">↗</span></div>
+          {% for post in site.posts limit: 5 %}
+          <a class="list-item article-home-item" href="{{ post.url | relative_url }}">
+            <span class="list-no">{{ forloop.index | prepend: '0' }}</span>
+            <div class="list-title">
+              <strong>{{ post.title }}</strong>
+              <small>{{ post.categories | first | replace: '-', ' ' | capitalize }} · {{ post.date | date: "%d %b %Y" }}</small>
+            </div>
+            <span class="list-arrow">↗</span>
+          </a>
+          {% else %}
+          <p>Belum ada artikel yang diterbitkan.</p>
+          {% endfor %}
         </div>
+        <div class="archive-cta"><a class="button button-secondary" href="/blog/">View all articles <span>→</span></a></div>
       </div>
     </section>
 
