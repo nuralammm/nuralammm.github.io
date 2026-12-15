@@ -1,315 +1,140 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Nuralam — AI, Technology & Software Engineering</title>
-  <meta
-    name="description"
-    content="Catatan, wawasan, riset, dan eksperimen seputar Artificial Intelligence, Agentic AI, Software Development, dan teknologi."
-  >
+  <meta name="description" content="Catatan, wawasan, riset, dan eksperimen seputar Artificial Intelligence, Agentic AI, Software Development, dan teknologi.">
   <meta name="author" content="Nuralam">
   <meta name="theme-color" content="#540B9D">
-
-  <link rel="stylesheet" href="assets/style.css">
-  <script src="assets/main.js" defer></script>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script src="/assets/main.js" defer></script>
 </head>
-
 <body>
   <div class="topline"></div>
-
-  <header class="header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Nuralam Home">
-        <span class="brand-mark">N</span>
-        <span class="brand-name">NURALAM<span class="brand-dot">.</span></span>
-      </a>
-
-      <nav class="nav" aria-label="Navigasi utama">
-        <a href="index.html" class="active">Home</a>
-
-        <div class="nav-dropdown">
-          <a href="#artificial-intelligence">AI <span aria-hidden="true">⌄</span></a>
-          <div class="dropdown-menu">
-            <a href="#artificial-intelligence">Artificial Intelligence</a>
-            <a href="#agentic-ai">Agentic AI</a>
-          </div>
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Nuralam Home">
+      <span class="brand-mark">N</span><span>NURALAM<span class="brand-dot">.</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Buka navigasi" aria-controls="primary-nav" aria-expanded="false">☰</button>
+    <nav class="nav" id="primary-nav" aria-label="Navigasi utama">
+      <a href="/" class="active">Home</a>
+      <div class="nav-dropdown">
+        <a href="#artificial-intelligence">AI <span aria-hidden="true">⌄</span></a>
+        <div class="dropdown-menu">
+          <a href="#artificial-intelligence">Artificial Intelligence</a>
+          <a href="#agentic-ai">Agentic AI</a>
         </div>
-
-        <a href="#software-development">Development</a>
-        <a href="#research">Research</a>
-        <a href="#projects">Projects</a>
-        <a href="about/">About</a>
-      </nav>
-
-      <a
-        class="nav-github"
-        href="https://github.com/nuralammm"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GitHub ↗
-      </a>
-    </div>
+      </div>
+      <a href="#software-development">Development</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="/about/">About</a>
+      <a class="nav-github" href="https://github.com/nuralammm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+    </nav>
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero">
-      <div class="container hero-inner">
+      <div class="wrap hero-inner">
         <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="status-dot"></span>
-            PERSONAL TECHNOLOGY BLOG
-          </div>
-
-          <h1>
-            Exploring the Future of
-            <span class="gradient-text">AI & Technology.</span>
-          </h1>
-
-          <p class="hero-lead">
-            Ruang untuk berbagi pengetahuan, mengeksplorasi teknologi,
-            mendokumentasikan riset, dan membangun solusi melalui
-            Artificial Intelligence dan Software Engineering.
-          </p>
-
+          <div class="eyebrow"><span class="status-dot"></span> PERSONAL TECHNOLOGY BLOG</div>
+          <h1>Exploring the Future of <span class="gradient-text">AI &amp; Technology.</span></h1>
+          <p class="hero-lead">Ruang untuk berbagi pengetahuan, mengeksplorasi teknologi, mendokumentasikan riset, dan membangun solusi melalui Artificial Intelligence dan Software Engineering.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#topics">
-              Explore Topics <span aria-hidden="true">→</span>
-            </a>
-            <a class="button button-secondary" href="about/">
-              About Me
-            </a>
+            <a class="button button-primary" href="#topics">Explore Topics <span aria-hidden="true">→</span></a>
+            <a class="button button-secondary" href="/about/">About Me</a>
           </div>
-
-          <div class="hero-meta">
-            <span>AI & Agentic Engineering</span>
-            <span>•</span>
-            <span>Software Development</span>
-            <span>•</span>
-            <span>Research</span>
-          </div>
+          <div class="hero-meta"><span>AI &amp; Agentic Engineering</span><span>•</span><span>Software Development</span><span>•</span><span>Research</span></div>
         </div>
-
-        <div class="hero-visual" aria-hidden="true">
-          <div class="orbit orbit-one"></div>
-          <div class="orbit orbit-two"></div>
-
-          <div class="core">
-            <strong>AI</strong>
-            <small>INNOVATION</small>
-          </div>
-
-          <div class="node node-one">Agentic AI</div>
-          <div class="node node-two">Software</div>
-          <div class="node node-three">Research</div>
-
-          <span class="spark spark-a">✦</span>
-          <span class="spark spark-b">✧</span>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="core"><strong>AI</strong><small>INNOVATION</small></div>
+          <div class="node node-a">Agentic AI</div><div class="node node-b">Software</div><div class="node node-c">Research</div>
+          <span class="spark spark-a">✦</span><span class="spark spark-b">✧</span>
         </div>
       </div>
     </section>
 
-    <!-- INTRO -->
     <section class="intro-band">
-      <div class="container intro-inner">
-        <div>
-          <span class="intro-index">01 / ABOUT THIS BLOG</span>
-          <h2>Knowledge. Experiment. Innovation.</h2>
-        </div>
-
-        <p>
-          Teknologi berkembang dengan cepat. Blog ini menjadi dokumentasi
-          proses belajar, eksplorasi, penelitian, dan eksperimen dalam
-          membangun solusi digital yang bermanfaat.
-        </p>
+      <div class="wrap intro-inner">
+        <div><span class="intro-index">01 / ABOUT THIS BLOG</span><h2>Knowledge. Experiment. Innovation.</h2></div>
+        <p>Teknologi berkembang dengan cepat. Blog ini menjadi dokumentasi proses belajar, eksplorasi, penelitian, dan eksperimen dalam membangun solusi digital yang bermanfaat.</p>
       </div>
     </section>
 
-    <!-- TOPICS -->
-    <section class="topics-section" id="topics">
-      <div class="container">
+    <section class="topics-section section" id="topics">
+      <div class="wrap">
         <div class="section-heading">
-          <div>
-            <span class="eyebrow">EXPLORE BY CATEGORY</span>
-            <h2>Topics of Interest</h2>
-          </div>
-          <p class="section-note">
-            Topik utama yang menjadi fokus eksplorasi dan publikasi.
-          </p>
+          <div><span class="eyebrow">EXPLORE BY CATEGORY</span><h2>Topics of Interest</h2></div>
+          <p class="section-note">Topik utama yang menjadi fokus eksplorasi dan publikasi.</p>
         </div>
-
-        <div class="topics-grid">
+        <div class="topic-grid">
           <article class="topic-card" id="artificial-intelligence">
-            <div class="topic-icon">✳</div>
-            <span class="topic-count">01</span>
+            <div class="topic-icon">✳</div><span class="topic-count">01</span>
             <h3>Artificial Intelligence</h3>
-            <p>
-              Generative AI, Large Language Models, AI tools,
-              AI engineering, dan otomatisasi berbasis AI.
-            </p>
-            <a href="#latest-articles" class="topic-bottom">
-              Explore topic <span>→</span>
-            </a>
+            <p>Generative AI, Large Language Models, AI tools, AI engineering, dan otomatisasi berbasis AI.</p>
+            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
           </article>
-
           <article class="topic-card" id="agentic-ai">
-            <div class="topic-icon">◇</div>
-            <span class="topic-count">02</span>
+            <div class="topic-icon">◇</div><span class="topic-count">02</span>
             <h3>Agentic AI</h3>
-            <p>
-              AI Agents, Multi-Agent Systems, Agentic Workflow,
-              dan pengembangan sistem otonom.
-            </p>
-            <a href="#latest-articles" class="topic-bottom">
-              Explore topic <span>→</span>
-            </a>
+            <p>AI Agents, Multi-Agent Systems, Agentic Workflow, dan pengembangan sistem otonom.</p>
+            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
           </article>
-
           <article class="topic-card" id="software-development">
-            <div class="topic-icon">⌘</div>
-            <span class="topic-count">03</span>
+            <div class="topic-icon">⌘</div><span class="topic-count">03</span>
             <h3>Software Development</h3>
-            <p>
-              Vibe Coding, programming, framework, software architecture,
-              database, API, DevOps, dan cloud.
-            </p>
-            <a href="#latest-articles" class="topic-bottom">
-              Explore topic <span>→</span>
-            </a>
+            <p>Vibe Coding, programming, framework, software architecture, database, API, DevOps, dan cloud.</p>
+            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
           </article>
-
           <article class="topic-card" id="research">
-            <div class="topic-icon">⌕</div>
-            <span class="topic-count">04</span>
-            <h3>Research & Learning</h3>
-            <p>
-              Riset ilmiah, paper review, data science,
-              analisis data, tutorial, dan pembelajaran.
-            </p>
-            <a href="#latest-articles" class="topic-bottom">
-              Explore topic <span>→</span>
-            </a>
+            <div class="topic-icon">⌕</div><span class="topic-count">04</span>
+            <h3>Research &amp; Learning</h3>
+            <p>Riset ilmiah, paper review, data science, analisis data, tutorial, dan pembelajaran.</p>
+            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
           </article>
-
           <article class="topic-card" id="projects">
-            <div class="topic-icon">▧</div>
-            <span class="topic-count">05</span>
-            <h3>Projects & Experiments</h3>
-            <p>
-              Dokumentasi proyek AI, pengembangan aplikasi,
-              eksperimen teknis, dan kontribusi open-source.
-            </p>
-            <a href="#latest-articles" class="topic-bottom">
-              Explore topic <span>→</span>
-            </a>
+            <div class="topic-icon">▧</div><span class="topic-count">05</span>
+            <h3>Projects &amp; Experiments</h3>
+            <p>Dokumentasi proyek AI, pengembangan aplikasi, eksperimen teknis, dan kontribusi open-source.</p>
+            <a class="topic-bottom" href="#latest-articles">Explore topic <span>→</span></a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- LATEST ARTICLES -->
-    <section class="latest-section" id="latest-articles">
-      <div class="container">
+    <section class="section latest-section" id="latest-articles">
+      <div class="wrap">
         <div class="section-heading">
-          <div>
-            <span class="eyebrow">LATEST PUBLICATIONS</span>
-            <h2>Latest Articles</h2>
-          </div>
-          <p class="section-note">
-            Catatan dan publikasi terbaru seputar teknologi.
-          </p>
+          <div><span class="eyebrow">LATEST PUBLICATIONS</span><h2>Latest Articles</h2></div>
+          <p class="section-note">Catatan dan publikasi terbaru seputar teknologi.</p>
         </div>
-
         <div class="writing-list">
-          <div class="list-item">
-            <span class="list-no">01</span>
-            <div class="list-title">
-              <strong>Artikel pertama segera hadir</strong>
-              <small>Artificial Intelligence · Coming Soon</small>
-            </div>
-            <span class="list-arrow">↗</span>
-          </div>
-
-          <div class="list-item">
-            <span class="list-no">02</span>
-            <div class="list-title">
-              <strong>Eksplorasi Agentic AI</strong>
-              <small>Agentic AI · Coming Soon</small>
-            </div>
-            <span class="list-arrow">↗</span>
-          </div>
-
-          <div class="list-item">
-            <span class="list-no">03</span>
-            <div class="list-title">
-              <strong>Software Development with AI</strong>
-              <small>Software Development · Coming Soon</small>
-            </div>
-            <span class="list-arrow">↗</span>
-          </div>
+          <div class="list-item"><span class="list-no">01</span><div class="list-title"><strong>Artikel pertama segera hadir</strong><small>Artificial Intelligence · Coming Soon</small></div><span class="list-arrow">↗</span></div>
+          <div class="list-item"><span class="list-no">02</span><div class="list-title"><strong>Eksplorasi Agentic AI</strong><small>Agentic AI · Coming Soon</small></div><span class="list-arrow">↗</span></div>
+          <div class="list-item"><span class="list-no">03</span><div class="list-title"><strong>Software Development with AI</strong><small>Software Development · Coming Soon</small></div><span class="list-arrow">↗</span></div>
         </div>
       </div>
     </section>
 
-    <!-- CLOSING -->
     <section class="closing-band">
-      <div class="container closing-inner">
-        <div>
-          <span class="eyebrow">LET'S CONNECT</span>
-          <h2>Ideas become valuable when they are built.</h2>
-          <p>
-            Mari terhubung, berbagi pengetahuan, dan mengeksplorasi
-            kemungkinan baru melalui teknologi.
-          </p>
-        </div>
-
+      <div class="wrap closing-inner">
+        <div><span class="eyebrow">LET'S CONNECT</span><h2>Ideas become valuable when they are built.</h2><p>Mari terhubung, berbagi pengetahuan, dan mengeksplorasi kemungkinan baru melalui teknologi.</p></div>
         <div class="closing-actions">
-          <a
-            class="button button-light"
-            href="https://github.com/nuralammm"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Visit GitHub ↗
-          </a>
-          <a class="button button-outline-light" href="about/">
-            About Me
-          </a>
+          <a class="button button-light" href="https://github.com/nuralammm" target="_blank" rel="noopener noreferrer">Visit GitHub ↗</a>
+          <a class="button button-outline-light" href="/about/">About Me</a>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
   <footer class="footer">
-    <div class="container footer-inner">
-      <a class="brand" href="index.html">
-        <span class="brand-mark">N</span>
-        <span class="brand-name">NURALAM<span class="brand-dot">.</span></span>
-      </a>
-
-      <span>
-        © <span id="current-year">2026</span> Nuralam.
-        Built with curiosity and technology.
-      </span>
-
-      <a
-        href="https://github.com/nuralammm"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        GitHub ↗
-      </a>
+    <div class="wrap footer-inner">
+      <a class="brand" href="/"><span class="brand-mark">N</span><span>NURALAM<span class="brand-dot">.</span></span></a>
+      <span>© <span id="current-year">2026</span> Nuralam. Built with curiosity and technology.</span>
+      <a href="https://github.com/nuralammm" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </div>
   </footer>
-
-  <script>
-    document.getElementById("current-year").textContent =
-      new Date().getFullYear();
-  </script>
 </body>
 </html>
