@@ -11,7 +11,7 @@ layout: default
         <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%d %B %Y" }}</time>
         {% if page.reading_time %}<span> · {{ page.reading_time }} MIN READ</span>{% endif %}
       </div>
-      {% if page.description %}<p class="article-lead">{{ page.description }}</p>{% endif %}
+      {% if page.description %}<p class="article-lead">{{ page.description }}</p>{% endif %}\n      {% if page.image %}<figure class="article-featured"><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}" loading="eager"><figcaption>{{ page.image_alt | default: page.title }}</figcaption></figure>{% endif %}
     </header>
     <article class="article-body">{{ content }}</article>
     <div class="article-footer">
