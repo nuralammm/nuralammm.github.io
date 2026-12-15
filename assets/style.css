@@ -212,7 +212,7 @@ a { color: inherit; }
 body { background: #FFFFFF; color: #242424; }
 .topline { background: linear-gradient(90deg,#D8FF4F 0%,#C7E98A 42%,#B9A4FF 100%); }
 .brand-mark { background: #D8FF4F; color:#242424; }
-.brand-dot, .status-dot, .spark { color:#D8FF4F; }
+.brand-dot, .status-dot, .spark { color:#B9A4FF; }
 .status-dot { background:#D8FF4F; box-shadow:0 0 0 4px #EFF8D0; }
 .nav a:hover, .nav a.active, .footer a:hover { color:#8D70D9; }
 .nav-github { color:#6F55C5 !important; }
