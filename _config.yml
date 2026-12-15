@@ -1,0 +1,32 @@
+title: "Nuralam"
+description: "Personal Technology & AI Engineering Knowledge Hub"
+url: "https://nuralammm.github.io"
+baseurl: ""
+lang: id
+author:
+  name: "Nuralam"
+  url: "https://github.com/nuralammm"
+
+markdown: kramdown
+highlighter: rouge
+permalink: /:year/:month/:day/:title/
+timezone: Asia/Jakarta
+
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor
+  - node_modules
+  - .github
