@@ -18,7 +18,7 @@ body { margin: 0; background: var(--paper); color: var(--ink); font-family: Inte
 a { color: inherit; }
 .topline { height: 4px; background: linear-gradient(90deg,#D8FF4F 0%,#C7E98A 42%,#B9A4FF 100%); }
 .wrap { width: min(var(--content), calc(100% - 48px)); margin-inline: auto; }
-.site-header { min-height: 78px; width: min(var(--content), calc(100% - 48px)); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; border-bottom: 1px solid var(--line); position: relative; z-index: 20; }
+.site-header { min-height: 78px; width: min(var(--content), calc(100% - 48px)); margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 28px; border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 100; background: rgba(255,255,255,.96); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-size: 14px; font-weight: 800; letter-spacing: 1.5px; white-space: nowrap; }
 .brand-mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; color: #242424; background: #D8FF4F; font-size: 18px; }
 .brand-dot { color: var(--saffron); }
@@ -210,7 +210,7 @@ a { color: inherit; }
   --lavender: #F1EDFF;
 }
 body { background: #FFFFFF; color: #242424; }
-.topline { background: linear-gradient(90deg,#B9A4FF 0%,#8D70D9 100%); }
+.topline { background: linear-gradient(90deg,#D8FF4F 0%,#C7E98A 42%,#B9A4FF 100%); }
 .brand-mark { background: #D8FF4F; color:#242424; }
 .brand-dot, .status-dot, .spark { color:#D8FF4F; }
 .status-dot { background:#D8FF4F; box-shadow:0 0 0 4px #EFF8D0; }
