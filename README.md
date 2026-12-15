@@ -4,7 +4,7 @@ Website personal untuk tulisan tentang AI, vibe coding, programming, software en
 
 ## 1. Repository GitHub
 
-Buat repository dengan nama **`nuralam.github.io`** pada akun GitHub `nuralam`.
+Buat repository dengan nama **`nuralam.github.io`** pada akun GitHub `nuralammm`.
 
 ## 2. Upload
 
